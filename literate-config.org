@@ -2160,9 +2160,9 @@ other terminal to this default session:
 #+begin_src shell :tangle shell/.shell_extras
 # If not running inside Emacs (via vterm/eshell...)
 if [[ -z "${INSIDE_EMACS}" && ( "${DISPLAY}" || "${SSH_TTY}" ) ]]; then
-  if command -v tmux &> /dev/null && [[ -z "${TMUX}" ]]; then
-    tmux attach -t default || tmux new -s default
-  fi
+    if command -v tmux &> /dev/null && [[ -z "${TMUX}" ]] && [[ $- == *i* ]]; then
+        tmux attach
+    fi
 fi
 #+end_src
 
