@@ -2503,7 +2503,7 @@ fi
 # Additionally, each config option is also explained in detail
 # on Ghostty's website, at https://ghostty.org/docs/config.
 
-theme = catppuccin-macchiato
+theme = Atom One Dark
 #+end_src
 
 * Arch Linux packages :linux:arch:manjaro:package:
