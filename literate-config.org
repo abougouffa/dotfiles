@@ -213,6 +213,7 @@ Automatically scan for projects under =+project-scan-dir-paths= at startup:
 #+begin_src emacs-lisp
 (+with-delayed!
   (+shutup!
+   (require 'project)
    (mapc (lambda (dir) (when (file-directory-p dir) (project-remember-projects-under dir)))
            '("~/Research/papers/"
              "~/Research/workspace/"
