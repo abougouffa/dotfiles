@@ -55,6 +55,7 @@
 ;; [[file:../../literate-config.org::*Projects][Projects:1]]
 (+with-delayed!
   (+shutup!
+   (require 'project)
    (mapc (lambda (dir) (when (file-directory-p dir) (project-remember-projects-under dir)))
            '("~/Research/papers/"
              "~/Research/workspace/"
